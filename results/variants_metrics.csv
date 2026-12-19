@@ -1,0 +1,175 @@
+variant,quantity,estimate,theory,unit
+1,mean,-0.012120799149254412,0.0,
+1,variance,1.0041394939143287,1.0,
+1,running mean at n = 10 000,-0.01212079914925442,0.0,
+1,share of running mean (n ≥ 10) inside ±1.96/√n,1.0,0.95,
+1,periodogram: mean level,-26.81496816272212,-26.989700043360187,dB
+1,periodogram: std/mean of the ordinates,1.016660194303964,1.0,
+1,periodogram: Σ P·Δf (= power),1.0395764010890682,1.0,
+2,P(x = 1),0.4936,0.5,
+2,mean,0.4936,0.5,
+2,variance,0.24998403840384034,0.25,
+2,R[0] = E{x²},0.4936,0.5,
+2,"mean of R[k], k = 1..20",0.24395044336492192,0.25,
+2,Welch 64: flat level,-32.99845351609491,-33.01029995663981,dB
+2,Welch 64: std/mean of the flat part,0.06522805580566768,,
+2,Welch 64: DC bin,-19.725133680619447,-19.619099503918605,dB
+2,Welch 256: flat level,-32.991271812298066,-33.01029995663981,dB
+2,Welch 256: std/mean of the flat part,0.1202755274973479,,
+2,Welch 256: DC bin,-13.801913115964183,-13.673740170064338,dB
+2,Welch 1024: flat level,-32.99122313387764,-33.01029995663981,dB
+2,Welch 1024: std/mean of the flat part,0.24715772739386585,,
+2,Welch 1024: DC bin,-7.857928212265881,-7.672155856792585,dB
+3,variance of the output,0.18741915782278185,0.18356811409448925,
+3,C_y[1]/C_y[0] (lag-1 correlation),0.9448207278448699,0.9426559128518388,
+3,"max |C_y[k] − theory|, k ≤ 80",0.006306703526353057,0.0,
+3,first zero crossing of C_y,6.0,6.0,lags
+3,input: mean Welch level,-26.970604902743446,-26.989700043360187,dB
+3,output: passband 0–70 Hz mean level,-26.776921449724938,-27.009847928916066,dB
+3,output: stopband 150–500 Hz mean level,-95.43533112591601,-95.48712540349398,dB
+3,output/input power ratio,0.18681814777771072,0.18356811409448925,
+4,segment 1: Welch mean level,-32.99803188756001,-33.01029995663981,dB
+4,segment 1: variance,0.25001096096070935,0.25,
+4,segment 2: Welch mean level,-20.878826111867134,-20.969100130080562,dB
+4,segment 2: variance,4.028844931830576,4.0,
+4,segment 3: Welch mean level,-26.896537863205868,-26.989700043360187,dB
+4,segment 3: variance,1.0288030859912336,1.0,
+4,segment 4: Welch mean level,-17.341628193968063,-17.44727494896694,dB
+4,segment 4: variance,9.203603141167598,9.0,
+4,whole record: Welch mean level,-21.447084952357493,-21.472151313194523,dB
+4,share of local means inside ±1.96σ/√W,0.8860759493670886,0.95,
+4,max |local variance − true| / true (windows inside a segment),0.17253213670722323,,
+5,ensemble Var{x[N]} / N,1.1515964138647752,1.0,
+5,ensemble mean of x[N],-5.175668138318531,0.0,
+5,sample ρ[100],0.8840687828090695,,
+5,sample ρ[1000],0.1335009727174686,,
+5,PSD slope 2–200 Hz (mean of 50),-1.9643584146905206,-2.0,decades/decade
+5,PSD slope 2–200 Hz (one realization),-1.9261942034105852,-2.0,decades/decade
+5,P(5 Hz)/P(100 Hz) (mean of 50),401.1800503120506,387.0443157818028,
+6,μ = 0: R[0],0.9905108704591532,1.0,
+6,μ = 0: C[0],0.9904332655141105,1.0,
+6,μ = 0: max |R[k] − C[k]|,8.273378626363903e-05,7.760494504278038e-05,
+6,"μ = 0: max |C[k]|, k ≥ 1",0.017986873666020448,0.0196,
+6,μ = 1: mean of R[k] − C[k],1.0167627301503768,1.0,
+6,μ = 1: max |C_y[k] − C_x[k]|,9.107298248878237e-18,0.0,
+6,FFT PSD: mean level (two-sided),-29.90423367851175,-30.0,dB
+6,FFT PSD: std/mean,1.0208623112872381,1.0,
+6,Wiener–Khinchin: max |DFT(R) − |X|²/N|,5.329070518200751e-15,0.0,
+7,"N(0, 1): variance",1.0014558045301227,1.0,
+7,"N(0, 1): excess kurtosis",-0.043564607615403705,0.0,
+7,"N(0, 1): periodogram level (mean of 500)",-26.990044919355757,-26.989700043360187,dB
+7,"U(−1, 1): variance",0.33136737864466154,0.3333333333333333,
+7,"U(−1, 1): excess kurtosis",-1.1852994830915944,-1.2,
+7,"U(−1, 1): periodogram level (mean of 500)",-31.760796724726873,-31.760912590556813,dB
+7,"U(−√3, √3): variance",1.000968956815644,1.0,
+7,"U(−√3, √3): excess kurtosis",-1.1972045382269596,-1.2,
+7,"U(−√3, √3): periodogram level (mean of 500)",-26.989751159976425,-26.989700043360187,dB
+7,"level difference N(0,1) − U(−1,1)",4.770751805371116,4.771212547196624,dB
+7,"level difference N(0,1) − U(−√3,√3)",-0.0002937593793319593,0.0,dB
+8,mean,-0.004184826506747671,0.0,
+8,variance,4.535998514729688,4.5,
+8,excess kurtosis,0.011456605092284633,-0.018518518518518517,
+8,ρ[k] amplitude of the cosine term,0.10489577094595409,0.1111111111111111,
+8,detected frequency,123.38797301758483,123.4,Hz
+8,frequency error,-0.012026982415179077,0.0,Hz
+8,peak above the noise level,15.344954302437376,,dB
+8,"detection rate, σ = 1 (SNR -3.0 dB)",1.0,,
+8,"detection rate, σ = 2 (SNR -9.0 dB)",1.0,,
+8,"detection rate, σ = 4 (SNR -15.1 dB)",1.0,,
+8,"detection rate, σ = 6 (SNR -18.6 dB)",1.0,,
+8,"detection rate, σ = 8 (SNR -21.1 dB)",0.99,,
+8,"detection rate, σ = 12 (SNR -24.6 dB)",0.47,,
+8,"detection rate, σ = 16 (SNR -27.1 dB)",0.18,,
+9,share of window means inside ±1.96/√W,0.9540816326530612,0.95,
+9,share of window variances inside 1 ± 1.96√(2/W),0.9336734693877551,0.95,
+9,std of window means,0.06455499720959576,0.06324555320336758,
+9,std of window variances,0.08804589384499503,0.08944271909999159,
+9,"periodogram: var/mean² (K = 1, Δf = 0.122 Hz)",0.9948956201650271,1.0,
+9,"Welch 4096: var/mean² (K = 3, Δf = 0.244 Hz)",0.34464713229591104,0.3333333333333333,
+9,"Welch 2048: var/mean² (K = 7, Δf = 0.488 Hz)",0.14915009508098376,0.14285714285714285,
+9,"Welch 1024: var/mean² (K = 15, Δf = 0.977 Hz)",0.06994419085333563,0.06666666666666667,
+9,"Welch 512: var/mean² (K = 31, Δf = 1.95 Hz)",0.03381754588647729,0.03225806451612903,
+9,"Welch 256: var/mean² (K = 63, Δf = 3.91 Hz)",0.01671817535009225,0.015873015873015872,
+9,"Welch 128: var/mean² (K = 127, Δf = 7.81 Hz)",0.008264381841895804,0.007874015748031496,
+9,fitted exponent of K (Welch),-0.9960601168837598,-1.0,
+10,output variance,0.09725689507985417,0.1,
+10,output excess kurtosis,0.08300850035498186,0.0,
+10,ρ_y[1],0.8966478431374644,0.9,
+10,ρ_y[5],0.49848478201839175,0.5,
+10,"max |ρ_y[k]|, k ≥ M",0.010721311246756515,0.0,
+10,"periodogram ratio out/in, 0–20 Hz",0.9537155556457442,0.958060023058801,
+10,output level at the first sidelobe 140–160 Hz,-40.18423373061387,-40.2569772135716,dB
+11,a₁ Yule–Walker,-0.7461844084490621,-0.75,
+11,a₂ Yule–Walker,0.5065654994937107,0.5,
+11,a₁ Burg,-0.7463039284391378,-0.75,
+11,a₂ Burg,0.5066537427175627,0.5,
+11,σ_w² Burg,0.9894777574903231,1.0,
+11,Burg vs statsmodels.burg: max |Δa|,4.440892098500626e-16,0.0,
+11,R[0] (variance),1.7640105437698665,1.777777777777778,
+11,R[1]/R[0],0.4952883951609281,0.5,
+11,peak frequency of the PSD (Burg p = 2),156.5,155.0,Hz
+11,peak level (Burg p = 2),-19.503105481324486,-19.53488709742,dB
+11,max |PSD error| Yule–Walker p = 2,0.1645313047755792,0.0,dB
+11,max |PSD error| Burg p = 2,0.1649832548564092,0.0,dB
+11,max |PSD error| Burg p = 8,0.4341246897391997,0.0,dB
+11,max |PSD error| Welch 512,1.951523652550474,0.0,dB
+11,order chosen by AIC,2.0,2.0,
+12,stationary noise: ANOVA p-value (equal window means),0.35656622641260455,,
+12,stationary noise: Levene p-value (equal window variances),0.8754979533611594,,
+12,stationary noise: range of window variances,0.10432035829361941,,
+12,chirp + noise: ANOVA p-value (equal window means),0.7876302652162743,,
+12,chirp + noise: Levene p-value (equal window variances),0.6569656731184916,,
+12,chirp + noise: range of window variances,0.15281913739268171,,
+12,segment 1: PSD in the chirp band 20–106 Hz minus outside,5.989637208697232,,dB
+12,segment 2: PSD in the chirp band 106–192 Hz minus outside,5.86455457146003,,dB
+12,segment 3: PSD in the chirp band 192–278 Hz minus outside,5.597456465812954,,dB
+12,segment 4: PSD in the chirp band 278–364 Hz minus outside,6.210967390214712,,dB
+12,segment 5: PSD in the chirp band 364–450 Hz minus outside,6.181422071537497,,dB
+13,signal 1 (σ = 1): energy Σx²,10019.107613308308,10000.0,
+13,signal 1 (σ = 1): standard deviation,1.0009975587379902,1.0,
+13,signal 1 (σ = 1): Welch hann level,-27.002498236103477,-26.989700043360187,dB
+13,signal 1 (σ = 1): Welch hann std/mean,0.15193780594747378,,
+13,signal 1 (σ = 1): Welch hamming level,-26.99638122288572,-26.989700043360187,dB
+13,signal 1 (σ = 1): Welch hamming std/mean,0.15500090305976064,,
+13,signal 2 (σ = 3): energy Σx²,90884.98801023941,90000.0,
+13,signal 2 (σ = 3): standard deviation,3.0147755667581504,3.0,
+13,signal 2 (σ = 3): Welch hann level,-17.411541497279472,-17.44727494896694,dB
+13,signal 2 (σ = 3): Welch hann std/mean,0.1728451501757484,,
+13,signal 2 (σ = 3): Welch hamming level,-17.410539699739186,-17.44727494896694,dB
+13,signal 2 (σ = 3): Welch hamming std/mean,0.17676247375040524,,
+13,energy ratio 2/1,9.071165967866992,9.0,
+13,level difference 2 − 1 (Hann),9.590956738824005,9.542425094393248,dB
+13,level difference Hann − Hamming (signal 1),-0.006117013217757261,0.0,dB
+14,ergodic: std of time averages,0.014751728004762014,0.015625,
+14,non-ergodic: std of time averages,1.009018510386697,1.0001220628628287,
+14,"non-ergodic: corr(time average, A_i)",0.9998787821876906,1.0,
+14,ergodic: share of n with |ensemble mean| ≤ 1.96/√M,0.952392578125,0.95,
+14,non-ergodic: ensemble mean averaged over n (= mean of A_i),0.027163047802123686,0.0,
+14,"non-ergodic: DC bin, realization 1",0.011612609884940728,0.011612609884940728,1/Hz
+14,"non-ergodic: DC bin, mean of 300",4.1593342264164885,4.166323353762766,1/Hz
+14,ergodic: 1 realization std/mean (f > 0),0.9863713752275818,1.0,
+14,"ergodic: mean of 300, std/mean over f",0.057318403419943,0.05773502691896257,
+14,"flat level (f > 0), both, mean of realizations",-26.988483712717656,-26.989700043360187,dB
+15,mean,1.4972538798191837,1.5,
+15,variance,2.961656613392329,3.0,
+15,skewness,0.012613766157590446,0.0,
+15,excess kurtosis,-0.6572351943658736,-0.6666666666666666,
+15,power E{x²},5.202702733329297,5.25,
+15,periodogram: peak frequency,80.31800497171874,80.3,Hz
+15,periodogram: −3 dB width,0.21630859375,,Hz
+15,periodogram: tone power,1.9883510974129035,2.0,
+15,periodogram: noise floor,-27.23708806567462,-26.989700043360187,dB
+15,periodogram: DC power,2.2460789555716913,2.25,
+15,Welch 512 (K = 15): peak frequency,80.31073757568892,80.3,Hz
+15,Welch 512 (K = 15): −3 dB width,2.8125,,Hz
+15,Welch 512 (K = 15): tone power,1.991147965275696,2.0,
+15,Welch 512 (K = 15): noise floor,-27.21849762994967,-26.989700043360187,dB
+15,Welch 512 (K = 15): DC power,2.2416982535634697,2.25,
+15,AR Burg p = 8: peak frequency,79.394029614697,80.3,Hz
+15,AR Burg p = 8: −3 dB width,7.334000000000003,,Hz
+15,AR Burg p = 8: tone power,1.3477594554004173,2.0,
+15,AR Burg p = 8: noise floor,-27.275223347716086,-26.989700043360187,dB
+15,AR Burg p = 94 (AIC): peak frequency,80.2328314223434,80.3,Hz
+15,AR Burg p = 94 (AIC): −3 dB width,0.0660000000000025,,Hz
+15,AR Burg p = 94 (AIC): tone power,1.9891424474861743,2.0,
+15,AR Burg p = 94 (AIC): noise floor,-27.23730549979772,-26.989700043360187,dB

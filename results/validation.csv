@@ -1,0 +1,14 @@
+,max |difference|
+acf biased vs np.correlate/N,4.7704895589362195e-17
+acf unbiased vs np.correlate/(N−k),1.965094753586527e-14
+"periodogram N=1024, boxcar vs scipy",8.673617379884035e-18
+"periodogram N=1024, hann vs scipy",8.673617379884035e-18
+"periodogram N=1001, boxcar vs scipy",5.204170427930421e-18
+"periodogram N=1001, hann vs scipy",1.734723475976807e-17
+"Welch nperseg=256, detrend=False vs scipy",1.734723475976807e-18
+"Welch nperseg=256, detrend=constant vs scipy",1.734723475976807e-18
+Parseval: Σ P·Δf − mean(x²),2.220446049250313e-16
+Wiener–Khinchin: DFT(r_biased) − |X|²/N,5.329070518200751e-15
+Burg p=8: coefficients vs statsmodels.burg,3.3306690738754696e-16
+Yule–Walker p=2: coefficients vs statsmodels,0.0
+Yule–Walker p=2: σ² vs statsmodels,0.0
